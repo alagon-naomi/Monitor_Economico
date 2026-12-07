@@ -16,3 +16,22 @@ class ClienteAPIEconomica:
             "User-Agent": "UNALM-LP2-ProyectoIntegrador/1.0 (uso academico)"
         })
         self.bitacora_consultas = []
+
+    def _peticion_segura(self, url: str, params: dict = None):
+        """Maneja errores de conexión, HTTP != 200, JSON inválido y respuestas vacías."""
+        try:
+            resp = self.sesion.get(url, params=params, timeout=self.timeout)
+        except requests.RequestException as exc:
+            raise RuntimeError(f"Error de conexión al consultar {url}: {exc}") from exc
+
+        if resp.status_code != 200:
+            raise RuntimeError(f"Código HTTP inesperado {resp.status_code} en {url}")
+
+        try:
+            datos = resp.json()
+        except ValueError as exc:
+            raise ValueError(f"La respuesta no es un JSON válido: {exc}") from exc
+
+        if not datos:
+            raise ValueError(f"Respuesta vacía desde {url}")
+        return datos
