@@ -18,4 +18,21 @@ def graficar_evolucion_inflacion(df, ruta_salida=None):
     if ruta_salida:
         fig.savefig(ruta_salida, dpi=150, bbox_inches="tight")
     plt.show()
+
+
+def graficar_comparacion_exportaciones(resumen, ruta_salida=None):
+    """Gráfico 2 (Barras): Comparación promedio de exportaciones (% del PBI)."""
+    fig, ax = plt.subplots(figsize=(8, 4.5))
+    datos = resumen.sort_values("exportaciones_prom", ascending=False)
+    colores = ["#1b5a82", "#2b8cbe", "#7bccc4", "#bae4bc"][: len(datos)]
+    ax.bar(datos["pais"], datos["exportaciones_prom"], color=colores)
+    ax.set_title("Peso promedio de las exportaciones en el PBI por país")
+    ax.set_xlabel("País")
+    ax.set_ylabel("Exportaciones (% del PBI)")
+    ax.grid(axis="y", alpha=0.3)
+    fig.tight_layout()
+    if ruta_salida:
+        fig.savefig(ruta_salida, dpi=150, bbox_inches="tight")
+    plt.show()
+
     
