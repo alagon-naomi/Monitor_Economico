@@ -35,4 +35,19 @@ def graficar_comparacion_exportaciones(resumen, ruta_salida=None):
         fig.savefig(ruta_salida, dpi=150, bbox_inches="tight")
     plt.show()
 
-    
+
+def graficar_relacion_pbi_inflacion(df, ruta_salida=None):
+    """Gráfico 3 (Dispersión): Relación entre inflación y crecimiento del PBI."""
+    fig, ax = plt.subplots(figsize=(8, 4.5))
+    for pais, grupo in df.groupby("pais"):
+        ax.scatter(grupo["inflacion_pct"], grupo["crecimiento_pbi_pct"], label=pais, alpha=0.75)
+    ax.axhline(0, color="gray", linestyle="--", linewidth=0.8)
+    ax.set_title("Relación entre inflación y crecimiento del PBI")
+    ax.set_xlabel("Inflación anual (%)")
+    ax.set_ylabel("Crecimiento del PBI (%)")
+    ax.legend()
+    ax.grid(alpha=0.3)
+    fig.tight_layout()
+    if ruta_salida:
+        fig.savefig(ruta_salida, dpi=150, bbox_inches="tight")
+    plt.show()
