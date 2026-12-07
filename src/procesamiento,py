@@ -57,3 +57,35 @@ class ProcesadorEconomico:
         df_ancho.columns.name = None
         return df_ancho
 
+    def integrar_tipo_cambio(self, df_wb: pd.DataFrame, tasas_fx: dict) -> pd.DataFrame:
+        """Integra la tabla histórica del Banco Mundial con los tipos de cambio vigentes."""
+        tabla_fx = pd.DataFrame([
+            {"pais_iso": iso, "moneda": mon, "tipo_cambio_usd": tasas_fx.get(mon)}
+            for iso, mon in self.MONEDAS_PAIS.items()
+        ])
+
+        df_integrado = df_wb.merge(tabla_fx, on="pais_iso", how="left")
+
+        # Se calcula el PBI per cápita equivalente en moneda local usando la tasa vigente
+        if "pbi_per_capita_usd" in df_integrado.columns:
+            df_integrado["pbi_per_capita_local"] = (
+                df_integrado["pbi_per_capita_usd"] * df_integrado["tipo_cambio_usd"]
+            ).round(2)
+
+        return df_integrado.sort_values(["pais_iso", "anio"]).reset_index(drop=True)
+
+    def generar_resumen(self, df: pd.DataFrame) -> pd.DataFrame:
+        """Genera tabla de indicadores resumen promedio por país."""
+        df_ordenado = df.sort_values(["pais_iso", "anio"])
+        return (
+            df_ordenado.groupby(["pais_iso", "pais"])
+            .agg(
+                anios_con_datos=("anio", "count"),
+                crecimiento_pbi_prom=("crecimiento_pbi_pct", "mean"),
+                inflacion_prom=("inflacion_pct", "mean"),
+                exportaciones_prom=("exportaciones_pct_pbi", "mean"),
+                ultimo_pbi_per_capita_usd=("pbi_per_capita_usd", "last"),
+            )
+            .round(2)
+            .reset_index()
+        )
