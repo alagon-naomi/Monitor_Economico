@@ -1,0 +1,276 @@
+{
+  "auditoria_consultas": [
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/PER/indicator/NY.GDP.MKTP.KD.ZG",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:33+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/PER/indicator/FP.CPI.TOTL.ZG",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:34+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/PER/indicator/NE.EXP.GNFS.ZS",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:34+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/PER/indicator/NY.GDP.PCAP.CD",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:34+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.MKTP.KD.ZG",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:34+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/CHL/indicator/FP.CPI.TOTL.ZG",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:35+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/CHL/indicator/NE.EXP.GNFS.ZS",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:35+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/CHL/indicator/NY.GDP.PCAP.CD",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:35+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/COL/indicator/NY.GDP.MKTP.KD.ZG",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:36+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/COL/indicator/FP.CPI.TOTL.ZG",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:36+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/COL/indicator/NE.EXP.GNFS.ZS",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:36+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/COL/indicator/NY.GDP.PCAP.CD",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:36+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/ECU/indicator/NY.GDP.MKTP.KD.ZG",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:37+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/ECU/indicator/FP.CPI.TOTL.ZG",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:37+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/ECU/indicator/NE.EXP.GNFS.ZS",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:37+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "World Bank API v2",
+      "url": "https://api.worldbank.org/v2/country/ECU/indicator/NY.GDP.PCAP.CD",
+      "parametros": {
+        "format": "json",
+        "date": "2014:2025",
+        "per_page": 100
+      },
+      "fecha_consulta_utc": "2026-12-07T22:14:37+00:00",
+      "restricciones": "Uso abierto CC BY 4.0; datos anuales sujetos a revisión oficial."
+    },
+    {
+      "fuente": "ExchangeRate-API (Open Access)",
+      "url": "https://open.er-api.com/v6/latest/USD",
+      "parametros": {},
+      "fecha_consulta_utc": "2026-12-07T22:14:38+00:00",
+      "restricciones": "Actualización diaria; uso gratuito sin clave con atribución."
+    }
+  ],
+  "tasas_cambio_usd": {
+    "PEN": 3.483989,
+    "CLP": 1030.85775,
+    "COP": 3528.28128,
+    "USD": 1
+  },
+  "total_registros_crudos": 192,
+  "muestra_cruda": [
+    {
+      "indicator": {
+        "id": "NY.GDP.MKTP.KD.ZG",
+        "value": "GDP growth (annual %)"
+      },
+      "country": {
+        "id": "PE",
+        "value": "Peru"
+      },
+      "countryiso3code": "PER",
+      "date": "2025",
+      "value": 3.43056395124466,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 1
+    },
+    {
+      "indicator": {
+        "id": "NY.GDP.MKTP.KD.ZG",
+        "value": "GDP growth (annual %)"
+      },
+      "country": {
+        "id": "PE",
+        "value": "Peru"
+      },
+      "countryiso3code": "PER",
+      "date": "2024",
+      "value": 3.5152749274832,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 1
+    },
+    {
+      "indicator": {
+        "id": "NY.GDP.MKTP.KD.ZG",
+        "value": "GDP growth (annual %)"
+      },
+      "country": {
+        "id": "PE",
+        "value": "Peru"
+      },
+      "countryiso3code": "PER",
+      "date": "2023",
+      "value": -0.350699814345759,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 1
+    },
+    {
+      "indicator": {
+        "id": "NY.GDP.MKTP.KD.ZG",
+        "value": "GDP growth (annual %)"
+      },
+      "country": {
+        "id": "PE",
+        "value": "Peru"
+      },
+      "countryiso3code": "PER",
+      "date": "2022",
+      "value": 2.81819976419922,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 1
+    },
+    {
+      "indicator": {
+        "id": "NY.GDP.MKTP.KD.ZG",
+        "value": "GDP growth (annual %)"
+      },
+      "country": {
+        "id": "PE",
+        "value": "Peru"
+      },
+      "countryiso3code": "PER",
+      "date": "2021",
+      "value": 13.4166456126513,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 1
+    }
+  ]
+}
