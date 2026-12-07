@@ -1,0 +1,22 @@
+"""Módulo de procesamiento, limpieza, validación con Regex e integración de datos."""
+
+import re
+import pandas as pd
+
+
+class ProcesadorEconomico:
+    """Limpia, valida con Regex, integra y resume los datos económicos."""
+
+    MONEDAS_PAIS = {
+        "PER": "PEN",
+        "CHL": "CLP",
+        "COL": "COP",
+        "ECU": "USD",
+    }
+
+    NOMBRES_INDICADORES = {
+        "NY.GDP.MKTP.KD.ZG": "crecimiento_pbi_pct",
+        "FP.CPI.TOTL.ZG": "inflacion_pct",
+        "NE.EXP.GNFS.ZS": "exportaciones_pct_pbi",
+        "NY.GDP.PCAP.CD": "pbi_per_capita_usd",
+    }
