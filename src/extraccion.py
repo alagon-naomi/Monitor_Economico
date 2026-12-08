@@ -16,7 +16,17 @@ class ClienteAPIEconomica:
             "User-Agent": "UNALM-LP2-ProyectoIntegrador/1.0 (uso academico)"
         })
         self.bitacora_consultas = []
-
+        
+    def _registrar_consulta(self, fuente: str, url: str, params: dict, restricciones: str):
+        """Guarda auditoría de fuente, fecha UTC, parámetros y restricciones de uso."""
+        self.bitacora_consultas.append({
+            "fuente": fuente,
+            "url": url,
+            "parametros": params,
+            "fecha_consulta_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "restricciones": restricciones,
+        })
+        
     def _peticion_segura(self, url: str, params: dict = None):
         """Maneja errores de conexión, HTTP != 200, JSON inválido y respuestas vacías."""
         try:
