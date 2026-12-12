@@ -36,3 +36,28 @@ La IA ayudó a identificar una consideración metodológica: las tasas de cambio
 Se revisó la correspondencia entre los gráficos del repositorio y la problemática del proyecto. El gráfico de líneas permite observar la evolución anual de la inflación; el gráfico de barras compara el peso promedio de las exportaciones en el PBI; y el gráfico de dispersión permite explorar la relación entre inflación y crecimiento económico.
 
 La revisión con IA permitió precisar que el indicador de exportaciones representa bienes y servicios en general, no exclusivamente productos agrícolas. Por ello, los resultados sirven como contexto macroeconómico para la agroexportación, pero no permiten medir directamente su desempeño.
+## Decisiones y modificaciones
+
+| Propuesta o aspecto evaluado | Decisión final |
+| --- | --- |
+| Utilizar el Banco Mundial y ExchangeRate-API. | Se mantuvieron ambas fuentes. |
+| Comparar cuatro países de la región. | Se mantuvieron Perú, Chile, Colombia y Ecuador. |
+| Analizar el periodo 2010–2025. | Se modificó el alcance a 2014–2025. |
+| Emplear un indicador de exportaciones de alimentos. | Se utilizó el indicador de exportaciones de bienes y servicios como porcentaje del PBI. |
+| Incorporar una base de datos SQLite. | Se optó por conservar los resultados en CSV y JSON. |
+| Separar las responsabilidades del código. | Se mantuvo la organización en módulos y un notebook de análisis. |
+
+## Verificación de la información
+
+La documentación fue contrastada mediante una revisión asistida por IA del código fuente, el notebook y los archivos incluidos en el repositorio. Se recalcularon los indicadores descriptivos a partir de `datos/datos_limpios.csv` y se revisó el registro de consultas de `datos/datos_crudos_meta.json`.
+
+| Comprobación | Resultado |
+| --- | --- |
+| Dimensiones de la tabla final | 48 filas y 10 columnas |
+| Observaciones por país | 12 |
+| Valores nulos en la tabla final | 0 |
+| Registros duplicados por país y año | 0 |
+| Consultas registradas | 17 |
+| Correlación entre inflación y crecimiento del PBI | 0,136 |
+
+La correlación obtenida es positiva débil y no demuestra una relación causal. También se identificó que el notebook conserva tasas de cambio diferentes de las almacenadas en el CSV, por lo que conviene sincronizar las salidas al ejecutar nuevamente el análisis. La revisión se efectuó sobre los archivos disponibles, sin realizar nuevas consultas a las APIs.
