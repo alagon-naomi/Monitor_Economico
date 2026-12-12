@@ -61,3 +61,8 @@ La documentación fue contrastada mediante una revisión asistida por IA del có
 | Correlación entre inflación y crecimiento del PBI | 0,136 |
 
 La correlación obtenida es positiva débil y no demuestra una relación causal. También se identificó que el notebook conserva tasas de cambio diferentes de las almacenadas en el CSV, por lo que conviene sincronizar las salidas al ejecutar nuevamente el análisis. La revisión se efectuó sobre los archivos disponibles, sin realizar nuevas consultas a las APIs.
+## Reflexión sobre el uso de IA
+
+La inteligencia artificial facilitó la elaboración de la propuesta, la generación de un borrador amplio, la evaluación de alternativas de implementación y la revisión de los resultados. Su aporte permitió organizar y documentar el trabajo, aunque fue necesario contrastar la propuesta inicial con las características del prototipo final.
+
+El uso de IA no garantiza por sí mismo que el código sea correcto ni que las interpretaciones sean válidas. La comprensión de los módulos, la revisión de los datos, las decisiones finales y la sustentación del proyecto son responsabilidad de los integrantes del grupo.
