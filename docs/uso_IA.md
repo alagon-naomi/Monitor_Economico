@@ -3,7 +3,7 @@
 **Proyecto:** Monitor Macroeconómico y Cambiario para Agroexportación (Perú vs. Región)  
 **Curso:** Lenguaje de Programación II — Grupo 5  
 **Responsable:** Perez Arteaga, Rodrigo Sebastian (20250417)  
-**Herramienta utilizada:** ChatGPT (OpenAI)
+**Herramienta utilizada:** ChatGPT (OpenAI) y Antigravity / Gemini (Google).
 
 ## Registro de consultas y aportes
 
@@ -36,6 +36,17 @@ La IA ayudó a identificar una consideración metodológica: las tasas de cambio
 Se revisó la correspondencia entre los gráficos del repositorio y la problemática del proyecto. El gráfico de líneas permite observar la evolución anual de la inflación; el gráfico de barras compara el peso promedio de las exportaciones en el PBI; y el gráfico de dispersión permite explorar la relación entre inflación y crecimiento económico.
 
 La revisión con IA permitió precisar que el indicador de exportaciones representa bienes y servicios en general, no exclusivamente productos agrícolas. Por ello, los resultados sirven como contexto macroeconómico para la agroexportación, pero no permiten medir directamente su desempeño.
+### Uso complementario de Antigravity y Gemini
+
+Según la bitácora compartida por el equipo, también se utilizaron Antigravity y Gemini como herramientas de asistencia en la programación y documentación del proyecto.
+
+**Consulta:** Evaluar alternativas para la organización modular del código, el manejo de errores en las solicitudes HTTP y la validación de datos mediante expresiones regulares.
+
+**Aporte:** Se propuso organizar el código en clases y funciones independientes, facilitando la extracción, el procesamiento y la visualización de los indicadores económicos. También se plantearon mecanismos de validación de parámetros y respuestas de las APIs.
+
+Estas herramientas también contribuyeron a la elaboración del diccionario de datos, permitiendo organizar la descripción de las variables, sus tipos de datos, unidades de medida y reglas de transformación.
+
+Las propuestas fueron contrastadas con la implementación final del proyecto y complementaron el trabajo realizado con ChatGPT.
 ## Decisiones y modificaciones
 
 | Propuesta o aspecto evaluado | Decisión final |
