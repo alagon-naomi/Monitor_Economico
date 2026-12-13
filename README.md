@@ -39,19 +39,18 @@ Proyecto_Integrador/
 │   ├── __init__.py                # Inicializador del paquete
 │   ├── extraccion.py              # Cliente HTTP con requests, manejo de errores y registro
 │   ├── procesamiento.py           # Limpieza, validación Regex (re), merge y resumen
-│   └── visualizacion.py           # Generación de gráficos comparativos y de tendencia
+│   └── visualizacion.py           # Generación de gráficos
 ├── analisis/
-│   └── analisis.ipynb             # Notebook principal ejecutable de inicio a fin
+│   └── analisis.ipynb             # Notebook principal
 ├── datos/
 │   ├── datos_crudos_meta.json     # Metadatos de auditoría (fuente, fecha UTC, parámetros) y muestra
 │   └── datos_limpios.csv          # Dataset integrado y validado (48 registros, 10 columnas)
 ├── resultados/                    # Gráficos exportados en formato PNG
 └── docs/
     ├── diccionario_datos.md       # Definición de variables y transformaciones aplicadas
-    ├── uso_IA.md                  # Bitácora transparente de uso de IAGen
-    ├── conclusiones.md            # Hallazgos, recomendaciones y análisis crítico
+    ├── uso_IA.md                  # Bitácora de uso de IA
+    ├── Presentación_Visual.pdf    # Material visual para la exposición
     └── reporte_tecnico.md         # Arquitectura y decisiones técnicas
-    └── storyboard.pdf             # Material visual para la sustentación
 ```
 
 ## 5. Instrucciones de Instalación y Ejecución
